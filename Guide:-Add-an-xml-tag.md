@@ -41,9 +41,11 @@ In the class it lists the elements. They have to be entered in the order written
 
 In xml, pXML->GetChildXmlValByName() is used to read the variable. It's an overloaded function and there are plenty of different ways to call it, including list readings. In this case the argument is a bool reference, meaning it will read a bool tag. The next argument is what the tag is named and the last argument is the default value, which for bools defaults to false (hence not written).
 
-### This means minOccur=0 allows the tag to be skipped and pXML->GetChildXmlValByName() sets the bool to false if it's not in xml.
+**This means minOccur=0 allows the tag to be skipped and pXML->GetChildXmlValByName() sets the bool to false if it's not in xml.**
 
 The approach for ints is the same and it defaults to 0.
+
+### The xml editor assumes the default values to be 0/false
 
 TODO: write about advanced xml topics like lists and other ways to nest xml elements.
 
