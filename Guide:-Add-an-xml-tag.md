@@ -9,7 +9,7 @@ private:
 bool m_bIgnoresBoycott;
 ```
 
-Next it needs to be initialized in the class contructor, in this case:
+Next it needs to be initialized in the class constructor, in this case:
 
 ```cpp
 m_bIgnoresBoycott(false),
