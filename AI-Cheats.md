@@ -1,3 +1,4 @@
+## About this page
 This page collects knowledge about the ways the AI "cheats" to pose a challenge to human players and where the associated code and values can be found.
 
 If you contribute to this page, please also leave your nickname at the end of the addition, so developers know who to talk to about a topic.
