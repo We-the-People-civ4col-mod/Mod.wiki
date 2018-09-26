@@ -13,26 +13,26 @@ If you contribute to this page, please also leave your nickname at the end of th
 
 (based on the difficulty level of the human player, discount scales with difficulty level)
 
-*Higher limit on money received from excess\overflowing yields getOverflowYieldSellPercent 
-*Sells yields that overflow (like the customs house) without having any special buildings  
-*AI get more immigrants CvGame::doTurn 
-*Increased rebel sentiment from bell production CvCity::doRebelSentiment()
-*Pays less for hurrying a build CvCity::hurryGold () 
-*Gets more gold for selling yield overflow CvCity::getOverflowYieldSellPercent (scales)
-*Pays less for tuition CvCity::getSpecialistTuition
-*More points if using the game option ADVANCED START CvPlayer::initFreeUnits
-*Free defensive unit(s) in ADVANCED_START  CvPlayer::initFreeUnits
+* Higher limit on money received from excess\overflowing yields getOverflowYieldSellPercent 
+* Sells yields that overflow (like the customs house) without having any special buildings  
+* AI get more immigrants CvGame::doTurn 
+* Increased rebel sentiment from bell production CvCity::doRebelSentiment()
+* Pays less for hurrying a build CvCity::hurryGold () 
+* Gets more gold for selling yield overflow CvCity::getOverflowYieldSellPercent (scales)
+* Pays less for tuition CvCity::getSpecialistTuition
+* More points if using the game option ADVANCED START CvPlayer::initFreeUnits
+* Free defensive unit(s) in ADVANCED_START  CvPlayer::initFreeUnits
 generally all sorts of free stuff in advanced start
-*Production discount for buildings and units  CvPlayer::getYieldProductionNeeded
-*Unknown -> CvPlayer::revolutionEuropeUnitThreshold
-*Less crosses needed for immigration CvPlayer::immigrationThreshold
-*Less food neeed for population growth CvPlayer::getGrowthThreshold
-*Pays less when purchasing units in every port CvPlayer::getEuropeUnitBuyPrice, CvPlayer::getAfricaUnitBuyPrice
-*CvPlayer::getPortRoyalUnitBuyPrice (not that you can buy anything there)
-*Needs less equipment for professions CvPlayer::getYieldEquipmentAmountUncached
+* Production discount for buildings and units  CvPlayer::getYieldProductionNeeded
+* Unknown -> CvPlayer::revolutionEuropeUnitThreshold
+* Less crosses needed for immigration CvPlayer::immigrationThreshold
+* Less food neeed for population growth CvPlayer::getGrowthThreshold
+* Pays less when purchasing units in every port CvPlayer::getEuropeUnitBuyPrice, CvPlayer::getAfricaUnitBuyPrice
+* CvPlayer::getPortRoyalUnitBuyPrice (not that you can buy anything there)
+* Needs less equipment for professions CvPlayer::getYieldEquipmentAmountUncached
 CvPlayer::doPrices
-*Lower maximum tax rate CvPlayer::doPrices
-More rebel sentiment from bells  CvCity::doRebelSentiment
+* Lower maximum tax rate CvPlayer::doPrices
+* More rebel sentiment from bells  CvCity::doRebelSentiment
 
 
 
