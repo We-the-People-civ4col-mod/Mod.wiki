@@ -1,0 +1,1 @@
+Rather than explaining, look at the diff for when it's actually done: [CivEffect xml file addition diff](https://github.com/We-the-People-civ4col-mod/Mod/compare/c7dbf9badf42...e23a8f51583a).
