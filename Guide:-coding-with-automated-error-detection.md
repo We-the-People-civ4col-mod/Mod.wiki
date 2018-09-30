@@ -52,6 +52,7 @@ BOOST_STATIC_ASSERT( sizeof(T) == sizeof(int));
 
 // make sure all enum values can fit in a single byte
 BOOST_STATIC_ASSERT(NUM_SOME_ENUM_TYPES <= 0x100);
+// note: this will ensure everything before NUM_SOME_ENUM_TYPES fits in a byte while we ignore NUM_SOME_ENUM_TYPES itself
 ```
 
 Usually the runtime asserts will be the most used and it's not surprisingly if somebody never end up with a good use case for BOOST_STATIC_ASSERT.
@@ -69,6 +70,8 @@ return pPlot->getSomeValue();
 ```
 
 This can be perfectly valid code. Imagine looping through all the plots next to a unit/building. If the unit/building plot is on the edge of the map, some of the plots will be NULL. That's not a bug, that's by design. No non-bug conditions should trigger an assert failure.
+
+Since this is an edge case and NULL pointers might not be used in multiple games in a row, it's a place where bugs can go unnoticed. This is a strong indication that you shouldn't assume functions to always return valid data even if you frequently use those functions without any issues.
 
 ### Multi line asserts
 
