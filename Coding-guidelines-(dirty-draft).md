@@ -1,3 +1,4 @@
+# coding
 - Prefix variable names with character that indicates the type. Eg bName, pName and aiName for boolean, pointer and array of integers.
 - additional m_ Prefix for members
 - Inline simple getters. Simple means that it just and only returns a member variable.
@@ -5,3 +6,9 @@
 - initialize members in constructor call
 - use asserts
 -- the absolute minimum usage is to check function parameters
+# committing
+- do not merge commits into the main branches, which by themselves leave the code broken
+- if you work on a large issue, create your own branch
+- keep the commit history on the main branches clean and slim
+- when you are finished with your implementation squash commits together which belong together
+- reference resolved issues in the final commit message
