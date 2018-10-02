@@ -1,2 +1,2 @@
--Prefix variable names with characters that indicates the type. Eg bName, pName and aiName for boolean, pointer and array of integers.
--
+- Prefix variable names with character that indicates the type. Eg bName, pName and aiName for boolean, pointer and array of integers.
+- Inline simple getters. Simple means that it just and only returns a member variable.
