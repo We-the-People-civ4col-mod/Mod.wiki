@@ -1,2 +1,4 @@
 - Prefix variable names with character that indicates the type. Eg bName, pName and aiName for boolean, pointer and array of integers.
+- additional m_ Prefix for members
 - Inline simple getters. Simple means that it just and only returns a member variable.
+- big O notation in comment on function definition
