@@ -1,0 +1,2 @@
+-Prefix variable names with characters that indicates the type. Eg bName, pName and aiName for boolean, pointer and array of integers.
+-
