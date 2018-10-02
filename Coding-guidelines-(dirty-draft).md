@@ -3,3 +3,5 @@
 - Inline simple getters. Simple means that it just and only returns a member variable.
 - big O notation in comment on function definition
 - initialize members in constructor call
+- use asserts
+-- the absolute minimum usage is to check function parameters
