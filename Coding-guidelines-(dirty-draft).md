@@ -9,7 +9,7 @@
 # committing
 - do not merge commits into the main branches, which by themselves leave the code broken
 - if you work on a large issue, create your own branch
-- keep the commit history on the main branches clean and slim
+- keep the commit history on the main branches clean and slim (use rebase merges)
 - when you are finished with your implementation squash commits together which belong together
 - important! reference resolved issues in the final commit message. make an amendment if you forgot to do that
 - close issues which are resolved and reference the commit hash if necessary
