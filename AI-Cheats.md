@@ -9,6 +9,10 @@ If you contribute to this page, please also leave your nickname at the end of th
 * If an AI player would incure a boycott, its cities would still be able to ignore the boycott. Currently hardcoded. Lookup CvCity::m_bIgnoresBoycott . ([Shades](https://github.com/orgs/We-the-People-civ4col-mod/people/ShadesOT))
 * The percentage of what is sold to europe from the warehouse overflow, has for the AI a minimum value, that depends on the players handicap level (explorer, pioneer, conquistador, ...) and not on the buildings in the AI cities. Code references to be added. ([Shades](https://github.com/orgs/We-the-People-civ4col-mod/people/ShadesOT))
 
+## AI limitations
+
+* Pioneers can't build monasteries, railroads or terraform (drain marsh, plant forest etc). CvPlayer::canBuild(), moved to CivEffectInfos.xml in CivEffect branch
+
 ## Preliminary list of handicap dependent cheats:
 
 (based on the difficulty level of the human player, discount scales with difficulty level)
@@ -33,6 +37,3 @@ generally all sorts of free stuff in advanced start
 CvPlayer::doPrices
 * Lower maximum tax rate CvPlayer::doPrices
 * More rebel sentiment from bells  CvCity::doRebelSentiment
-
-
-
