@@ -1,3 +1,9 @@
+# Purpose of this page
+This page lists all functions which the executable expects to be available and callable in a mod. Functions are made available to the exe by marking them with `DLLExport`. Eg
+```cpp
+	DllExport void CvCity::updateSelectedCity();
+```
+For any reasons unknown, a lot of more functions than required by the executable have been marked with `DLLExport`.
 # Colonization pitboss exe dll interface
 ```cpp
 void boolsToString(bool const *,int,class CvString *);
