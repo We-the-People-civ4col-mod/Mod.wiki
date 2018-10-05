@@ -4,7 +4,7 @@ This page lists all functions which the executable expects to be available and c
 	DllExport void CvCity::updateSelectedCity();
 ```
 For any reasons unknown, a lot of more functions than required by the executable, have been marked with `DLLExport`. Thus everytime you come accross a function, which is marked `DLLExport` but is not in this list, the `DLLExport` can be removed.
-The important thing to note is, that functions in the below lists MUST NOT be removed from the code and the `DLLExport` mark must not be removed or the game will crash if the exe tries to call a not existent function.
+The important thing to note is, that functions in the below lists MUST NOT be removed from the code and the `DLLExport` mark must not be removed or the game will crash if the exe tries to call a non existent function.
 # Colonization pitboss exe dll interface
 ```cpp
 void boolsToString(bool const *,int,class CvString *);
