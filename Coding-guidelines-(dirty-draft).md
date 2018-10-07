@@ -1,4 +1,7 @@
 # coding
+- VERBOSELY COMMENT ON YOUR CODE! This is most likely the most important coding guideline in a project with various teammembers, who join and leave at random and don't know each other. Always think of a person, reading your section of the code the first time. Can it immediately understand what the code does and why it is done that way from the code and the comments alone?
+
+
 - Use verbose variable names
 - Prefix variable names with character that indicates the type. Eg bName, pName and aiName for boolean, pointer and array of integers.
 - additional m_ Prefix for members
@@ -7,7 +10,7 @@
 - initialize members in constructor call
 - use asserts
 -- the absolute minimum usage is to check function parameters
-- Verbosely comment on your code. Always think of an unaware person looking at the code. Can one understand what is going on and why it is done a certain way, the first time one reads the code?
+
 # committing
 - do not merge commits into the main branches, which by themselves leave the code broken
 - if you work on a large issue, create your own branch
