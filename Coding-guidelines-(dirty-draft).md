@@ -7,7 +7,7 @@
 - initialize members in constructor call
 - use asserts
 -- the absolute minimum usage is to check function parameters
-- Verbosely comment on your code. Always think of an unaware person looking at the code. Can one understand what is going on and why it is done this way, the first time one reads the code?
+- Verbosely comment on your code. Always think of an unaware person looking at the code. Can one understand what is going on and why it is done a certain way, the first time one reads the code?
 # committing
 - do not merge commits into the main branches, which by themselves leave the code broken
 - if you work on a large issue, create your own branch
