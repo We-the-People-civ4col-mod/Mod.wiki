@@ -270,6 +270,7 @@ I was trying to, but then my set next statement blew up the stack frame. Apparen
 
 - With build of commit 801c47d
 - When ending the turn
+- see https://github.com/We-the-People-civ4col-mod/Mod/issues/179
 
 
 Assert Failed
@@ -279,3 +280,4 @@ Line:  12148
 Expression:  iValue >= 0
 Message:  promotion value going negative
 
+***
