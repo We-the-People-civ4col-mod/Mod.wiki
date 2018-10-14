@@ -15,12 +15,26 @@ AR0.5625 is the prevalent AR as of 2018-10.
 * Images with a different AR are vertically elongated or crunched to make them AR0.75 .
 * If the game window has a lower AR than 0.75, the image is cut at the top and bottom equally.
 
-### Examples
-1. An image of AR0.75 is used for the loading screen.
+### Example 1
+An image of AR0.75 is used for the loading screen.
 
-If the game window is of AR0.75, the image is fully displayed. 
+If the game window is of AR0.75, the image is fully displayed.
+
+![](https://i.imgur.com/9pzGxSc.jpg)
+
 If the  game window is of AR < AR0.75, the image is cut at the top and the bottom.
 
-2. An image of AR0.5625 is used for the loading screen. 
-If the game window is of AR0.75, the image is vertically elongated to AR0.75 and thus displayed vertically distorted. 
+![](https://i.imgur.com/9P55bS9.jpg)
+
+### Example 2
+An image of AR0.5625 is used for the loading screen.
+
+![](https://i.imgur.com/Hnkk1Qg.jpg)
+
+If the game window is of AR0.75, the image is vertically elongated to AR0.75 and thus displayed vertically distorted.
+
+![](https://i.imgur.com/H1Axd9K.jpg) 
+
 If the  game window is of AR < AR0.75, the image is vertically elongated to AR0.75 and then cut at the top and the bottom, thus displayed vertically distorted and cut.
+
+![](https://i.imgur.com/YudZV72.jpg)
