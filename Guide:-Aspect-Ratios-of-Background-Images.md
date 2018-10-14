@@ -20,7 +20,7 @@ AR0.5625 is the prevalent AR as of 2018-10.
 * The game engine expects all images to have AR0.75 , nonregarding the actual AR of the game window.
 * Images with a different AR than 0.75 can be used though.
 * The engine always stretches/crunches the image width to fit the width of the game window.
-* Images with AR < AR0.75 are vertically elongated to make them AR0.75 .
+* Images with AR < AR0.75 are vertically stretched to make them AR0.75 .
 * If the game window is of AR < AR0.75, the image is cut at the top and bottom equally.
 
 ### Example 1 of a bad background image
@@ -39,11 +39,11 @@ An image of AR0.5625 is used for the loading screen. The important content fills
 
 ![](https://i.imgur.com/Hnkk1Qg.jpg)
 
-If the game window is of AR0.75, the image is vertically elongated to AR0.75 and thus displayed vertically distorted.
+If the game window is of AR0.75, the image is vertically stretched to AR0.75 and thus displayed vertically distorted.
 
 ![](https://i.imgur.com/H1Axd9K.jpg) 
 
-If the  game window is of AR < AR0.75, the image is vertically elongated to AR0.75 and then cut at the top and the bottom, thus displayed vertically distorted and cut.
+If the  game window is of AR < AR0.75, the image is vertically stretched to AR0.75 and then cut at the top and the bottom, thus displayed vertically distorted and cut.
 
 ![](https://i.imgur.com/YudZV72.jpg)
 
