@@ -35,7 +35,7 @@ If the  game window is of AR < AR0.75, the image is cut at the top and the botto
 ![](https://i.imgur.com/9P55bS9.jpg)
 
 ### Example 2 of a bad background image
-An image of AR0.5625 is used for the loading screen.
+An image of AR0.5625 is used for the loading screen. The important content fills the image from top to bottom.
 
 ![](https://i.imgur.com/Hnkk1Qg.jpg)
 
