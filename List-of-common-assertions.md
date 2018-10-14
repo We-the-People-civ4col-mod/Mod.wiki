@@ -265,4 +265,17 @@ devolution [7:40 AM]
 I was trying to, but then my set next statement blew up the stack frame. Apparently it does not work when the break is not in the same frame
 
 
+***
+
+
+- With build of commit 801c47d
+- When ending the turn
+
+
+Assert Failed
+
+File:  DLLSources\.\CvUnit.cpp
+Line:  12148
+Expression:  iValue >= 0
+Message:  promotion value going negative
 
