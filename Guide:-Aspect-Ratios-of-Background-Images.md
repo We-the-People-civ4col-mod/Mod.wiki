@@ -12,7 +12,7 @@ AR0.5625 is the prevalent AR as of 2018-10.
 ## Criteria for good background images
 
 * To be displayed undistorted, background images must be of AR0.75 .
-* To make an image look good on an AR < AR0.75 , use one which does not lose it's main content when cut. Either by selecting an image that satisfies this naturally, or by adding black fillers at the top and bottom.
+* To make an image look good on an AR < AR0.75 , use one which does not lose it's main content when cut to an AR < AR0.75 . Either by selecting an image that satisfies this naturally, or by adding black fillers at the top and bottom.
 
 ![](https://i.imgur.com/tnpQsH6.jpg)  ![](https://i.imgur.com/Wwp3Rbq.jpg)
 
