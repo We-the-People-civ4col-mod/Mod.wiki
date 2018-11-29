@@ -16,7 +16,9 @@ In theory any client will do. This guide will assume [SmartGIT](https://www.synt
 
 ## Download the files
 
-Use the git clone feature. It's in the repository menu. Clone the URL https://github.com/We-the-People-civ4col-mod/Mod.git. Sometimes it's causing permission problems (antivirus etc), in which case the ssh URL can be used ssh://git@github.com/We-the-People-civ4col-mod/Mod.git, though ssh can lead to other setup issues. In general, if git doesn't work right in the first try, ask for help.
+Use the git clone feature. It's in the repository menu. Clone the URL https://github.com/We-the-People-civ4col-mod/Mod.git. Sometimes it's causing problems with self signed certificates (antivirus etc), in which case the ssh URL can be used ssh://git@github.com/We-the-People-civ4col-mod/Mod.git, though ssh require extra setup. In general, if git doesn't work right in the first try, ask for help.
+
+SSH keys: [https://help.github.com/articles/connecting-to-github-with-ssh/](https://help.github.com/articles/connecting-to-github-with-ssh/)
 
 The place to clone is in MODS in Colonization. The repository has the files laid out to work as a mod if cloned to the right location.
 
