@@ -15,6 +15,7 @@ m_ is used before anything else to indicate that the variable is a member of a c
 | i | integer | int iLength | |
 | k | info reference | const CvUnitInfo& kUnit = GC.getUnitInfo(eUnit) | No idea why vanilla picked k |
 | p | pointer | CvUnit* pUnit | |
+| sz | Cv(W)String | szName | should we split CvString and CvWString? They use 8 and 16 bit chars respectively, hence not fully compatible. |
 
 ### Arrays
 
