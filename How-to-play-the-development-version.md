@@ -1,0 +1,1 @@
+This guide will tell you how to download, compile, play and update the development version. More text coming soon.
