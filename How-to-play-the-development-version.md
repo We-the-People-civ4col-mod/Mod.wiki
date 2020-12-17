@@ -1,4 +1,4 @@
-This guide will tell you how to download, compile, play and update the development version. More text coming soon.
+This guide will tell you how to download, compile, play and update the development version. More text coming soon. Also we need screenshots of where the buttons are in GitHub Desktop.
 
 Table of contents
 
