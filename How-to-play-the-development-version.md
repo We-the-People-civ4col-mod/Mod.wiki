@@ -5,9 +5,10 @@ Table of contents
 
 You will need to install:
 * [GitHub Desktop](https://desktop.github.com/)
-* [Strawberry Perl](http://strawberryperl.com/) (pick 64 bit version if you are unsure)
+* [Strawberry Perl](http://strawberryperl.com/)
 * Colonization
 
+(pick 64 bit versions if you are unsure)
 
 ***
 
