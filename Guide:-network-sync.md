@@ -83,3 +83,7 @@ A list of the generic ones. There are a number of special purpose ones as well, 
 | sendDoCommand    | CvUnit   | doCommand       | int iData1, int iData2, bool bAlt  |
 
 Other places to find network code are CvDiplomacy.pyand CvEventManager.py
+
+***
+
+See also [proposal to add more network functions](https://github.com/We-the-People-civ4col-mod/Mod/issues/137).
