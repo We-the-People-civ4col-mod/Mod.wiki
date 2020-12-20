@@ -31,3 +31,5 @@ A command line window will open and the DLL will be compiled. If it ends with co
 ***
 
 Play the game normally.
+
+TODO: guide on how to start the game directly in the mod rather than vanilla
