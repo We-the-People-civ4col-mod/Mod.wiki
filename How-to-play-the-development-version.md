@@ -8,7 +8,7 @@ You will need to install:
 * [Strawberry Perl](http://strawberryperl.com/)
 * Colonization
 
-(pick 64 bit versions if you are unsure)
+(pick the 64 bit version if you are unsure)
 
 ***
 
