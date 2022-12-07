@@ -29,6 +29,8 @@ In general mainly two of them are interesting:
 
 People generally use 2, through if you plan to play for hours without altering anything in xml, 6 might be better.
 
+How much slower (6) is depends on your CPU, but you can likely expect something like 5-7 times slower, which means it might take like 3 minutes extra. The extra compile time doesn't really matter if you compile once and then play for hours, but if you want to change xml settings and then restart the game to see the result over and you do that multiple times in a row, it quickly adds up. This is one of the reasons why there are multiple options for compiling the DLL rather than just "the best".
+
 ***
 
 Once the DLL is compiled, the game can be played normally.
