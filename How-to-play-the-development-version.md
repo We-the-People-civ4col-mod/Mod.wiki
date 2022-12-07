@@ -2,6 +2,8 @@ This guide will tell you how to download, compile, play and update the developme
 
 First of all, a git client is needed. Any git client can be used, but this guide will assume [smartGIT](https://www.syntevo.com/smartgit/) because experience tells that it's the client where inexperienced git users have the fewest problems. Also it's free for non-commercial use.
 
+Also this guide is aimed at people who will not program themselves. However the guide for getting the MS visual studio up and running is almost the same. At the end there is a guide on visual studio, which can be ignored for non-programmers.
+
 
 ***
 
@@ -46,3 +48,11 @@ compile.pl is able to create a shortcut to starting the game directly in the mod
 3. Play
 
 Step 2 can be skipped if the bat file is used to start the game, making it way more convenient.
+
+***
+
+### Visual Studio
+
+In project files there is a Microsoft visual studio project file. This can be used to get a full IDE to work with should you wish to explore the source code. Any version can be used, through people tend to use 2010 and 2017. It makes no difference as the IDE is just a frontend to the makefile, which will always use the 2003 compiler (has to be same as the exe for memory allocation reasons).
+
+Just double click it and get going. There are a few bat files related to the project file. It can be converted between 2010 and 2017 as using the correct version allows full use of IDE features such as jump to where functions are declared etc. Also Setup Debugger.bat sets up the ability to start the game from inside the project, with or without the debugger attached. Doing that will force compiling first and as such it will work like the bat file to start the game.
