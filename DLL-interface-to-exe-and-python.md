@@ -59,3 +59,5 @@ TODO: write how to redirect a function name
 # DLL<->Python
 
 TODO
+
+Note: the python interface doesn't care about DllExport. It is absolutely not needed to expose functions to python.
