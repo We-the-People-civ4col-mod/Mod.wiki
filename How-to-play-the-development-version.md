@@ -12,7 +12,7 @@ In Colonization (next to Colonization.exe), you should have or create a folder c
 Use git to clone https://github.com/We-the-People-civ4col-mod/Mod.git (hotkey control+shift+O)
 Place it in MODS/We-The-People
 
-Select the branch "New Hope" or switch to it using the branch selector in the bottom left.
+Select the branch "develop" or switch to it using the branch selector in the bottom left.
 
 ***
 
