@@ -1,6 +1,6 @@
 This guide will tell you how to **download, compile, play** and **update** the development version.
 
-First of all, a git client is needed. Any git client can be used, but this guide will assume [smartGIT](https://www.syntevo.com/smartgit/) because experience tells that it's the client where inexperienced git users have the fewest problems. Also it's free for non-commercial use.
+First of all, a **git client** is needed. Any git client can be used, but this guide will assume [smartGIT](https://www.syntevo.com/smartgit/) because experience tells that it's the client where inexperienced git users have the fewest problems. Also it's free for non-commercial use.
 
 Also this guide is aimed at people who will not program themselves. However the guide for getting the MS visual studio up and running is almost the same. At the end there is a guide on visual studio, which can be ignored for non-programmers.
 
