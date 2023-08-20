@@ -1,4 +1,4 @@
-This guide will tell you how to download, compile, play and update the development version.
+This guide will tell you how to **download, compile, play** and **update** the development version.
 
 First of all, a git client is needed. Any git client can be used, but this guide will assume [smartGIT](https://www.syntevo.com/smartgit/) because experience tells that it's the client where inexperienced git users have the fewest problems. Also it's free for non-commercial use.
 
