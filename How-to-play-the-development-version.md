@@ -25,6 +25,7 @@ Select the branch **"develop"** or switch to it using the branch selector in the
 
 This gives the option of 6 different ways to compile the DLL. Typing help will explain the difference between each of them.
 In general mainly two of them are interesting:
+
 (2) Dynamic Release: a decently optimized DLL, which is fast to compile and adapts to xml changes
 (6) Hardcoded Final Release: slow to compile, needs recompilation for xml changes, but is optimized to the fastest possible gameplay
 
