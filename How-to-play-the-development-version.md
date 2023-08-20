@@ -17,10 +17,9 @@ Select the branch **"develop"** or switch to it using the branch selector in the
 ***
 
 1. Go into MODS/We-The-People/**Project Files**.
-2. Double click on Get **Compiler.bat**
-3. This will install the compiler.
-4. If needed, it will tell you how to install **strawberry perl** as well as opening the download URL in the default browser.
-5. Once perl is installed, double click **compile.pl** to compile
+2. Double click on Get **Compiler.bat** (This will install the compiler required for step 4.)
+3. If needed, it will tell you how to install **strawberry perl** as well as opening the download URL in the default browser.
+4. Once perl is installed, double click **compile.pl** to compile
 
 ***
 
