@@ -10,7 +10,7 @@ Also this guide is aimed at people who will not program themselves. However the 
 In Colonization (next to Colonization.exe), you should have or create a folder called MODS.
 
 Use git to clone https://github.com/We-the-People-civ4col-mod/Mod.git (hotkey control+shift+O)
-Place it in MODS/We-The-People
+Create the local repository inside the /MODS folder and call it e.g. /We-The-People
 
 Select the branch **"develop"** or switch to it using the branch selector in the bottom left.
 
