@@ -1,6 +1,8 @@
 This guide will tell you how to **download, compile, play** and **update** the development version.
 
-First of all, a **git client** is needed. Any git client can be used, but this guide will assume [smartGIT](https://www.syntevo.com/smartgit/) because experience tells that it's the client where inexperienced git users have the fewest problems. Also it's free for non-commercial use.
+First of all, a **git client** is needed. Any git client can be used. Many people use [tortoise git](https://tortoisegit.org/), so pick that one if you don't know which one to use.
+
+It's recommended to install git in the default location and not use a portable install. This will reduce risk of problems with the scripts later.
 
 Also this guide is aimed at people who will not program themselves. However the guide for getting the MS visual studio up and running is almost the same. At the end there is a guide on visual studio, which can be ignored for non-programmers.
 
@@ -9,7 +11,7 @@ Also this guide is aimed at people who will not program themselves. However the 
 
 In Colonization (next to Colonization.exe), you should have or create a folder called /MODS.
 
-Use git to clone https://github.com/We-the-People-civ4col-mod/Mod.git (hotkey control+shift+O).
+Use git to clone https://github.com/We-the-People-civ4col-mod/Mod.git.
 
 Create the local repository you clone **inside the /MODS folder** and call it e.g. /We-The-People
 
@@ -20,6 +22,7 @@ Select the branch **"develop"** or switch to it using the branch selector in the
 1. Go into MODS/We-The-People/**Project Files**.
 2. Double click on Get **Compiler.bat** (This will install the compiler required for step 4.)
 3. If needed, it will tell you how to install **strawberry perl** as well as opening the download URL in the default browser.
+     **The portable installer will NOT work**.
 4. Once perl is installed, double click **compile.pl** to compile
 
 ***
