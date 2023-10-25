@@ -13,7 +13,7 @@ That one works on my Windows 10 computer.\
  The 2013 compiled one doesn't.  Don't know why.
 
 ## JetBrains community edition 2016.1 
-   Available at https://www.jetbrains.com/pycharm/download/other.html\
+   Available at https://www.jetbrains.com/pycharm/download/other.html \
    Take the Community Edition
 > [!IMPORTANT]
 > It is the last version of this IDE to support Python 2.4
