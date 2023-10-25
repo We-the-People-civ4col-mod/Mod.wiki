@@ -20,7 +20,7 @@ That one works on my Windows 10 computer.\
 
 ***
 
-#How to enable Python debugging within Civ
+# How to enable Python debugging within Civ
 
 In the ``CivilizationIV.ini`` of your personal folder. Reeplace these options:
 
