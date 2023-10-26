@@ -10,7 +10,10 @@ Tip: use a backup. Being able to try multiple times is nice the day you suddenly
 
 ## Notepad++ illustrated guide
 
+
 ![image](https://github.com/We-the-People-civ4col-mod/Mod/assets/7459821/f9fec71b-6ff9-4ce3-9d62-fc2ffd7d24c6)
+
+![image](https://github.com/We-the-People-civ4col-mod/Mod/assets/7459821/82c01b1f-6ce8-4782-9244-794c95ca1df0)
 
 ![image](https://github.com/We-the-People-civ4col-mod/Mod/assets/7459821/e75a991b-fb0d-4be9-9080-165c1e87be29)
 
