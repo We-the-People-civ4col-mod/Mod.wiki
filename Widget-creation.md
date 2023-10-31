@@ -19,6 +19,8 @@ The best practice is to add as the last element of the list.
 
 ## Create the new Widget
 
+Most of the declarative work takes place in ``CvDLLWidgetData.cpp``
+
 ```C++
 
 template<> // This lines tells the compiler we use a fully defined template
