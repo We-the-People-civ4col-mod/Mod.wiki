@@ -93,7 +93,8 @@ WidgetData* WidgetData::getNew(const CvWidgetDataStruct& widgetData)
 When placing graphical elements with python calls, there are 3 parameters at the end.
 ```Python
 screen.setText(self.getNextWidgetName(), "Background", szTaxRate, CvUtil.FONT_RIGHT_JUSTIFY,
-    self.XResolution - CyInterface().determineWidth(szExit) - self.STANDARD_MARGIN * 2, self.STANDARD_MARGIN, 0, FontTypes.TITLE_FONT,
+    self.XResolution - CyInterface().determineWidth(szExit) - self.STANDARD_MARGIN * 2, self.STANDARD_MARGIN, 
+    0, FontTypes.TITLE_FONT,
     WidgetTypes.WIDGET_HELP_TAX_CALCULATION, self.player_id, -1 )  # here
 ```
 
