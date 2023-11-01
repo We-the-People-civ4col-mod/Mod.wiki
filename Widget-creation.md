@@ -145,5 +145,7 @@ screen.setText(self.getNextWidgetName(), "Background", szTaxRate, CvUtil.FONT_RI
     WidgetTypes.WIDGET_HELP_TAX_CALCULATION, self.player_id, -1 )  # here
 ```
 
+The three parameters on the last line correspond to the CvWidgetDataStruct, in that order the ``WidgetTypes eWidgetType``, ``int iData1`` and ``int iData2``
+
 Doing so will attach the behaviour of the C++ class we defined above  to this zone of text.
 
