@@ -23,7 +23,7 @@ Whenever an action happens to a widget (any widget), code is called, which ident
 
 Long story short : ``WidgetTypes.GENERAL`` has neither meaning nor behaviour attached.
 
-The main advantage of WidgetTypes.GENERAL is that it doesn't bind the graphical component to a predetermined behaviour when clicked, hovered, or dragged and dropped. 
+The main advantage of ``WidgetTypes.GENERAL`` is that it doesn't bind the graphical component to a predetermined behaviour when clicked, hovered, or dragged and dropped. 
 
 This feature becomes an issue when we want a component to have the same behaviour across all screens, or having access to state not exposed via the Python API. It forces to make calls that are slow, forces to duplicate game logic on both Python script and C++. All of this is explained in issue #929
 
