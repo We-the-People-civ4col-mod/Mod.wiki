@@ -42,9 +42,8 @@ The path of the file within the mod is ``Assets/XML/GlobalTypes.xml``
 
 This list will be added to the end of the vanilla WidgetTypes. Since only the vanilla widgets have restrictions regarding ordering, widgets mentioned in xml can be of any order.
 
-## Rebuild the DLL to take it into account
-
-## Create the new Widget
+> [!IMPORTANT]
+> Recompiling the DLL is necessary to take the new widget type into account
 
 ## C++
 
@@ -57,7 +56,7 @@ class WidgetContainer<WIDGET_HELP_TAX_CALCULATION> : public WidgetData
 {
 ```
 
-Everything regarding the widget will be kept in a single class as that makes it much easier to look up the specifics about a specific WidgetTypes. The code here is the standard for all widgets, through obviously the widget name differs.
+Everything regarding the widget will be kept in a single class as that makes it much easier to look up the specifics about a specific WidgetTypes. The code here is the standard for all widgets, through obviously the widget type will differ.
 
 
 ```cpp
@@ -73,7 +72,13 @@ public:
 
 This saves iData1 and iData2. This allows naming and types for those two variables, which will be consistent for all actions. It's not required to use both, or in some cases none of them will be needed and the constructor can be skipped entirely.
 
+
+At this point the widget is fully declared in C++ and will be called whenever it should be called. The only step left is to add actions.
+
+## Adding actions in C++
+
 ```cpp
+// Attention, this function is defined outside the scope of the class WidgetContainer<WIDGET_HELP_TAX_CALCULATION>
 WidgetData* WidgetData::getNew(const CvWidgetDataStruct& widgetData)
 {
 	switch (widgetData.m_eWidgetType)
@@ -86,24 +91,19 @@ WidgetData* WidgetData::getNew(const CvWidgetDataStruct& widgetData)
 }
 ```
 Each widget has to return an instance in this function, so adding a widget means adding a single line in this function.
-
-At this point the widget is fully declared in C++ and will be called whenever it should be called. The only step left is to add actions.
-
-## Adding actions in C++
-
 Each possible action has a dedicated function. It overrides the base class function, which does nothing meaning anything not mentioned will just do nothing.
 
 | Function | Description |
 |---  |---  |
-| void generateMouseOverText(CvWStringBuffer &szBuffer) |  |
-| bool onLeftCLick() | |
-| bool onRightClick() | |
-| bool onDoubleLeftClick() | |
-| bool onDragAndDropOn(const CvWidgetDataStruct destinationWidgetData) | Widgets added with addDragableButton or addDragableButtonAt can be dragged around. Ending the dragging will call this where destinationWidgetData is the widget the original one landed on top of |
+| void generateMouseOverText(CvWStringBuffer &szBuffer) |  This allows to fill a text zone that appears when hovering a point of interest, such as an unit, or the tax rate display to get the details of the calculation|
+| bool onLeftCLick() | The action that should be taken on a left click |
+| bool onRightClick() | The action that should be taken on a right click |
+| bool onDoubleLeftClick() | The action that should be taken on a double click |
+| bool onDragAndDropOn(const CvWidgetDataStruct destinationWidgetData) | Widgets added with ``addDragableButton`` or addDragableButtonAt can be dragged around. Ending the dragging will call this where destinationWidgetData is the widget the original one landed on top of |
 | bool isPediaLink() | Tells if clicking the widget provides a valid link to a Colopedia page |
 
 
-
+```C++
 
 
 	void parseHelp(CvWStringBuffer& szBuffer) const
@@ -127,23 +127,17 @@ Each possible action has a dedicated function. It overrides the base class funct
 			const CvWString st = gDLL->getText("TXT_KEY_MISC_TAX_RATE", 
 				kColony.getTaxRate(), 
 				kColony.NBMOD_GetMaxTaxRate());
-			// st.ToUpper?
+
 			szBuffer.append(st);
 		}
 	}
 };
 ```
 
-the first lines are the most crucial to understand of all this work.
 
-And then edit the ``WidgetData::getNew`` method to explicitely include this new templated class
-
-```C++
-
-``` 
 ## Python invocation
 
-When placing graphical elements with python calls, there are 3 parameters at the end.
+When placing graphical elements with Python calls, there are 3 parameters at the end.
 ```Python
 screen.setText(self.getNextWidgetName(), "Background", szTaxRate, CvUtil.FONT_RIGHT_JUSTIFY,
     self.XResolution - CyInterface().determineWidth(szExit) - self.STANDARD_MARGIN * 2, self.STANDARD_MARGIN, 
