@@ -39,3 +39,7 @@ Generally no. Git will try to merge and unless you changed something in a file, 
 ### Why so complicated? Why not just send the files as a zip. Everybody knows a zip
 
 Git logs all changes every single time somebody commits something. Also the auto merge of changes means using git will ensure we all have one shared version. Not using git will force us to constantly fork and have one personal project each, which will be a pain to merge manually.
+
+## Good, but how do I get started
+
+This is done by following the guide [how to play the development version](https://github.com/We-the-People-civ4col-mod/Mod/wiki/How-to-play-the-development-version)
