@@ -21,6 +21,7 @@ Vanilla uses Hungarian notation to indicate the type of each variable. It is use
 |--|--|--|
 | m_ | member variable of a class | |
 | a | array (usually C style) | used after m_, but before any other prefix |
+| b | bool | |
 | e | enum | |
 | em_ | enum map | mod added type |
 | i | integer | |
@@ -29,6 +30,8 @@ Vanilla uses Hungarian notation to indicate the type of each variable. It is use
 | k | reference | no idea why vanilla picked k for this |
 | p | pointer | |
 | sz | string | usually CvString or CvWString |
+
+List is not complete as various people haven't used this consistently due to not remembering all of them and/or not caring enough.
 
 After the prefix, the variable is named as a sentence where each word starts with uppercase and no spaces, underscores or similar, example: m_aiExampleArray. 
 
