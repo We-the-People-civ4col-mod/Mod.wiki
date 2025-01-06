@@ -13,6 +13,69 @@
 - use asserts
 -- the absolute minimum usage is to check function parameters
 
+# variable naming
+
+Vanilla uses Hungarian notation to indicate the type of each variable. It is used as follows:
+
+| prefix | meaning | comment |
+|--|--|--|
+| m_ | member variable of a class | |
+| a | array (usually C style) | used after m_, but before any other prefix |
+| e | enum | |
+| em_ | enum map | mod added type |
+| i | integer | |
+| ia_ | info array | mod added type |
+| info_ | info array | mod added type |
+| k | reference | no idea why vanilla picked k for this |
+| p | pointer | |
+| sz | string | usually CvString or CvWString |
+
+After the prefix, the variable is named as a sentence where each word starts with uppercase and no spaces, underscores or similar, example: m_aiExampleArray. 
+
+## Proposed name change
+
+Hungarian notation helps when the types aren't type strict. For instance char* can be a string, char array and a pointer to a single byte variable. We can't tell which one based on the variable, so more strict naming is needed to indicate the purpose.
+
+In the modern era, such arbitrary variables aren't recommended. Instead we should tell variable types apart based on which enum or class instance they represent. C style arrays are generally prone to bugs, so they should be replaced anyway, if nothing else, then with a class containing the pointer, so we have a deconstructor to free memory, access functions to test array bounce etc. EnumMap works based on this principle.
+
+m_ seems like a good idea for private member variables in classes. Public variables in structs can obmit them as such structs shouldn't really be anything other than a collection of public variables and the names are used elsewhere for access.
+
+p should likely be kept to remind that it can be NULL. Use of naked pointers should be reduced if not completely eliminated, through it might be hard to get rid of some of them.
+
+a should be kept, but made to apply to only C style arrays. It will then slowly die as we replace those arrays with more safe types of arrays.
+
+i should likely be kept, but also in many cases replaced. We should have classes for movement points and other stuff like that to make the code more readable and easier for the compiler to detect mistakes. It also makes it easier to use clean code by moving certain code aspects into variable classes, like a movement points class can have everything with MOVE_DENOMINATOR internally, resulting in better use of code encapsulation.
+
+The rest of the prefixes can likely be omitted as they indicate enum of class use, in which case the type tells everything we need to know.
+
+Names should likely use all lowercase and underscores as "spaces" in names makes it easier to read them, like eDefendingUnit vs defending_unit. We might make the same considerations for functions, like CvPlot::isValidDomainForLocation vs CvPlot::is_valid_domain_for_location.
+
+## Issues with not using Hungarian notation
+
+Say we have a function, which contains
+
+| name | meaning |
+|--|--|
+| pUnit | pointer to CvUnit instance |
+| iUnit | unit ID (through this is sometimes UnitTypes as int) |
+| eUnit | UnitClass of the unit |
+| kUnit | CvUnitInfo reference |
+| eProfession | enum value of the current profession |
+| kProfession | reference to CvProfessionInfo |
+
+Getting rid of prefixes means we will have multiple variables just called unit. We need to consider a naming convention, which can handle a case like this.
+
+# File and class prefixes
+
+| prefix | meaning |
+|--|--|
+| Cv | DLL internals or DLL interacting with the EXE |
+| Cy | DLL functions exposed to python and related to code to this (like code to expose enums) |
+| no prefix | basically the same as Cv, but modders have not been consistent in adding that to new files or functions |
+| EXE | EXE_interface.cpp is the only file with this prefix. It has wrapper functions to avoid the exe calling Cv functions directly, hence freeing up the Cv functions to change arguments if needed |
+
+Cy is used consistently. Cv is not and we may consider how we will handle the DLL internals in the future, particularly in terms of classes. Many classes will NOT benefit from a Cv prefix, like CvEnumMap just looks stupid.
+
 # committing
 - do not merge commits into the main branches, which by themselves leave the code broken
 - if you work on a large issue, create your own branch
