@@ -25,6 +25,7 @@ Vanilla uses Hungarian notation to indicate the type of each variable. It is use
 | e | enum | |
 | em_ | enum map | mod added type |
 | i | integer | |
+| ui | unsigned integer | |
 | ia_ | info array | mod added type |
 | info_ | info array | mod added type |
 | k | reference | no idea why vanilla picked k for this |
