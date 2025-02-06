@@ -47,9 +47,12 @@ In other words arguments can optionally be added. They can be accessed by using 
 |---|---|---|
 | %d | int value | |
 | %D | int value | same as %d? |
-| %f | | float? Might be getChar() icon |
+| %f | show GameFont icon | needs an int argument |
+| %F | show GameFont icon | needs an int argument |
 | %s | string | |
 | %% | % | displaying % in text |
+
+TODO: figure out if there is any difference between lowercase and uppercase
 
 After the keyword there has to be the index of the argument setting it and optionally a string to tell translators what it is. Note that the arguments are 1 indexed, so there is no %d0.
 
