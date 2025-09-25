@@ -8,7 +8,7 @@
   It is not needed to put it in the `PATH `.
 
 ## HAP debugger
-   available at this link : https://sourceforge.net/projects/hapdebugger/files/HapDebugger%20Binaries/Hap%20Debugger%205.1/HapDebugger_Aug_27_2005.zip/download\
+   available at this link : https://sourceforge.net/projects/hapdebugger/files/HapDebugger%20Binaries/Hap%20Debugger%205.1/
 That one works on my Windows 10 computer.\
  The 2013 compiled one doesn't.  Don't know why.
 
